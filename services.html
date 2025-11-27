@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Icon Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { black: '#020202', red: '#E60002', white: '#FFFFFF', grey: '#5E5C5D' }
+                    },
+                    fontFamily: { 'orenburg': ['Orenburg', 'serif'], 'sans': ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-black text-brand-white font-sans antialiased">
+
+    <!-- Nav (Same as Index) -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-brand-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="index.html" class="flex items-center"><img src="logo.png" alt="Icon Automotive" class="h-12 w-auto object-contain"></a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300">Home</a>
+                <a href="about.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300">About</a>
+                <a href="services.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300 font-bold">Services</a>
+                <a href="contact.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300">Contact</a>
+                <a href="https://catalog.iconautomotive.com" target="_blank" class="px-5 py-2 border border-brand-red text-brand-red hover:bg-brand-red hover:text-white transition-all duration-300 uppercase text-xs tracking-widest font-bold">Catalog</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-white hover:text-brand-red focus:outline-none"><i class="fas fa-bars text-2xl"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-black absolute w-full border-b border-brand-red/30">
+            <div class="px-4 pt-4 pb-6 space-y-4 flex flex-col items-center">
+                <a href="index.html" class="block text-lg tracking-widest hover:text-brand-red">Home</a>
+                <a href="about.html" class="block text-lg tracking-widest hover:text-brand-red">About</a>
+                <a href="services.html" class="block text-lg tracking-widest hover:text-brand-red">Services</a>
+                <a href="contact.html" class="block text-lg tracking-widest hover:text-brand-red">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-40 pb-20 px-4 text-center relative">
+        <div class="absolute inset-0 z-0">
+             <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover opacity-30">
+             <div class="absolute inset-0 bg-gradient-to-b from-brand-black/80 to-brand-black"></div>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto fade-in-up">
+            <h1 class="font-orenburg text-5xl md:text-7xl mb-6 text-white">INTELLIGENT <span class="text-brand-red">SOLUTIONS</span></h1>
+            <p class="text-gray-300 text-lg">Comprehensive automotive management for individuals and fleets.</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 pb-24">
+        
+        <div class="space-y-24">
+            
+            <!-- Service 1: Buy -->
+            <div class="grid md:grid-cols-2 gap-12 items-center reveal-on-scroll">
+                <div class="order-2 md:order-1">
+                    <div class="h-1 w-12 bg-brand-red mb-6"></div>
+                    <h2 class="font-orenburg text-3xl mb-4">PURCHASE ASSISTANCE</h2>
+                    <p class="text-brand-grey mb-6">Navigating the luxury car market requires expertise. We guide you through the purchase of your dream vehicle, ensuring verification, negotiation, and seamless delivery.</p>
+                    <a href="https://wa.me/2347085060716?text=Good%20day%20Icon%20Automotive%2C%20I%20am%20interested%20in%20purchasing%20a%20vehicle." target="_blank" class="inline-flex items-center text-brand-red font-bold uppercase tracking-widest text-sm hover:text-white transition">
+                        Start Purchase <i class="fab fa-whatsapp ml-2 text-lg"></i>
+                    </a>
+                </div>
+                <div class="order-1 md:order-2">
+                    <img src="https://images.unsplash.com/photo-1562141989-c5c79ac8f576?q=80&w=2070&auto=format&fit=crop" class="rounded-sm grayscale hover:grayscale-0 transition duration-500 shadow-2xl">
+                </div>
+            </div>
+
+            <!-- Service 2: Sell -->
+            <div class="grid md:grid-cols-2 gap-12 items-center reveal-on-scroll">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?q=80&w=2071&auto=format&fit=crop" class="rounded-sm grayscale hover:grayscale-0 transition duration-500 shadow-2xl">
+                </div>
+                <div>
+                    <div class="h-1 w-12 bg-brand-red mb-6"></div>
+                    <h2 class="font-orenburg text-3xl mb-4">SELL YOUR CAR</h2>
+                    <p class="text-brand-grey mb-6">Upgrade your lifestyle. We handle the sale of your current vehicle, connecting you with verified buyers to ensure you get the best value with zero stress.</p>
+                    <a href="https://wa.me/2347085060716?text=Good%20day%20Icon%20Automotive%2C%20I%20am%20interested%20in%20having%20my%20car%20sold." target="_blank" class="inline-flex items-center text-brand-red font-bold uppercase tracking-widest text-sm hover:text-white transition">
+                        Sell Now <i class="fab fa-whatsapp ml-2 text-lg"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Service 3: Fleet Purchases -->
+            <div class="grid md:grid-cols-2 gap-12 items-center reveal-on-scroll">
+                <div class="order-2 md:order-1">
+                    <div class="h-1 w-12 bg-brand-red mb-6"></div>
+                    <h2 class="font-orenburg text-3xl mb-4">CORPORATE FLEET ACQUISITION</h2>
+                    <p class="text-brand-grey mb-6">For businesses that demand excellence. We source high-quality vehicles for company fleets, ensuring reliability and brand consistency for your organization.</p>
+                    <a href="https://wa.me/2347085060716?text=Good%20day%20Icon%20Automotive%2C%20I%20am%20interested%20in%20company%20car%20purchases." target="_blank" class="inline-flex items-center text-brand-red font-bold uppercase tracking-widest text-sm hover:text-white transition">
+                        Inquire Fleet <i class="fab fa-whatsapp ml-2 text-lg"></i>
+                    </a>
+                </div>
+                <div class="order-1 md:order-2">
+                    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=2070&auto=format&fit=crop" class="rounded-sm grayscale hover:grayscale-0 transition duration-500 shadow-2xl">
+                </div>
+            </div>
+
+            <!-- Service 4: Fleet Management -->
+            <div class="grid md:grid-cols-2 gap-12 items-center reveal-on-scroll">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=2070&auto=format&fit=crop" class="rounded-sm grayscale hover:grayscale-0 transition duration-500 shadow-2xl">
+                </div>
+                <div>
+                    <div class="h-1 w-12 bg-brand-red mb-6"></div>
+                    <h2 class="font-orenburg text-3xl mb-4">FLEET MANAGEMENT</h2>
+                    <p class="text-brand-grey mb-6">Maximize efficiency. We offer comprehensive management services for your company's fleet, handling maintenance schedules, logistics, and tracking.</p>
+                    <a href="https://wa.me/2347085060716?text=Good%20day%20Icon%20Automotive%2C%20I%20am%20interested%20in%20fleet%20management%20services." target="_blank" class="inline-flex items-center text-brand-red font-bold uppercase tracking-widest text-sm hover:text-white transition">
+                        Manage Fleet <i class="fab fa-whatsapp ml-2 text-lg"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer (Shared) -->
+    <footer class="bg-black border-t border-brand-red/20 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <img src="logo.png" alt="Icon Automotive" class="h-10 mb-6">
+                    <p class="text-gray-500 text-sm leading-relaxed">Redefining automotive standards in Africa.</p>
+                </div>
+                <div>
+                    <h4 class="font-orenburg text-xl mb-6 text-brand-white">EXPLORE</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-brand-red transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-brand-red transition">Our Story</a></li>
+                        <li><a href="services.html" class="hover:text-brand-red transition">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-orenburg text-xl mb-6 text-brand-white">CONTACT</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li><i class="fas fa-map-marker-alt text-brand-red mr-2"></i> Ibadan, Oyo State, Nigeria</li>
+                        <li><i class="fas fa-phone text-brand-red mr-2"></i> 0708 506 0716</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-orenburg text-xl mb-6 text-brand-white">FOLLOW US</h4>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-brand-red text-2xl transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-brand-red text-2xl transition"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 text-xs mb-4 md:mb-0">&copy; 2025 Icon Automotive. All rights reserved.</p>
+                <a href="https://adekani.com.ng" target="_blank" class="flex items-center group">
+                    <span class="text-gray-600 text-xs mr-3 group-hover:text-brand-red transition">Website by Adekani</span>
+                    <img src="adekani.png" alt="Adekani" class="h-6 opacity-50 group-hover:opacity-100 transition">
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

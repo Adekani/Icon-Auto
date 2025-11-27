@@ -1,0 +1,81 @@
+/* Font Face for Orenburg (Local File) */
+@font-face {
+    font-family: 'Orenburg';
+    src: url('Orenburg.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Custom Utilities that Tailwind doesn't cover by default */
+:root {
+    --brand-red: #E60002;
+    --brand-black: #020202;
+}
+
+/* Selection Color */
+::selection {
+    background-color: var(--brand-red);
+    color: white;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #111;
+}
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--brand-red);
+}
+
+/* Text Stroke Effect (Used in Hero) */
+.text-stroke-red {
+    -webkit-text-stroke: 1px var(--brand-red);
+    color: transparent;
+    transition: all 0.5s ease;
+}
+.text-stroke-red:hover {
+    color: var(--brand-red);
+}
+
+/* Animations */
+.fade-in-up {
+    animation: fadeInUp 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.delay-200 {
+    animation-delay: 0.2s;
+}
+
+/* Reveal on Scroll Class (Triggered by JS) */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile Menu Animation */
+#mobile-menu {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform-origin: top;
+}

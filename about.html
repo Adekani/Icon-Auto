@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Icon Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { black: '#020202', red: '#E60002', white: '#FFFFFF', grey: '#5E5C5D' }
+                    },
+                    fontFamily: { 'orenburg': ['Orenburg', 'serif'], 'sans': ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-black text-brand-white font-sans antialiased">
+
+    <!-- Nav (Same as Index) -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-brand-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="index.html" class="flex items-center"><img src="logo.png" alt="Icon Automotive" class="h-12 w-auto object-contain"></a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300">Home</a>
+                <a href="about.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300 font-bold">About</a>
+                <a href="services.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300">Services</a>
+                <a href="contact.html" class="text-sm uppercase tracking-widest hover:text-brand-red transition-colors duration-300">Contact</a>
+                <a href="https://catalog.iconautomotive.com" target="_blank" class="px-5 py-2 border border-brand-red text-brand-red hover:bg-brand-red hover:text-white transition-all duration-300 uppercase text-xs tracking-widest font-bold">Catalog</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-white hover:text-brand-red focus:outline-none"><i class="fas fa-bars text-2xl"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-black absolute w-full border-b border-brand-red/30">
+            <div class="px-4 pt-4 pb-6 space-y-4 flex flex-col items-center">
+                <a href="index.html" class="block text-lg tracking-widest hover:text-brand-red">Home</a>
+                <a href="about.html" class="block text-lg tracking-widest hover:text-brand-red">About</a>
+                <a href="services.html" class="block text-lg tracking-widest hover:text-brand-red">Services</a>
+                <a href="contact.html" class="block text-lg tracking-widest hover:text-brand-red">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-40 pb-20 px-4 text-center bg-[url('https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat relative">
+        <div class="absolute inset-0 bg-brand-black/90"></div>
+        <div class="relative z-10 max-w-4xl mx-auto fade-in-up">
+            <h1 class="font-orenburg text-5xl md:text-7xl mb-6">OUR <span class="text-brand-red">GENESIS</span></h1>
+            <p class="text-gray-300 text-lg md:text-xl">Five years of excellence. Driven by passion, defined by integrity.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        
+        <!-- Story -->
+        <div class="grid md:grid-cols-2 gap-16 mb-24 items-center reveal-on-scroll">
+            <div>
+                <h2 class="font-orenburg text-3xl mb-6">THE VISION</h2>
+                <p class="text-brand-grey mb-4 leading-relaxed">
+                    Founded 5 years ago by <span class="text-white font-semibold">Jeremiah Olubanjo</span> and <span class="text-white font-semibold">Folarin Agbolamagbim</span>, Icon Automotive was created to fill a void in the African automotive market. We saw a need for a brand that didn't just sell cars, but sold confidence and lifestyle.
+                </p>
+                <p class="text-brand-grey mb-4 leading-relaxed">
+                    Our team, including our marketing lead <span class="text-white font-semibold">Adekani Olubanjo</span>, works tirelessly to curate inventory that meets the diverse needs of high-income individuals, fleet managers, and sellers alike.
+                </p>
+            </div>
+            <div class="relative">
+                <div class="border-2 border-brand-red p-2">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=2070&auto=format&fit=crop" alt="The Team" class="w-full grayscale hover:grayscale-0 transition duration-500">
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission/Vision Cards -->
+        <div class="grid md:grid-cols-3 gap-8 mb-24 reveal-on-scroll delay-200">
+            <div class="bg-zinc-900 p-8 border-t-4 border-brand-red hover:-translate-y-2 transition duration-300 shadow-lg shadow-red-900/10">
+                <i class="fas fa-eye text-3xl text-brand-red mb-6"></i>
+                <h3 class="font-orenburg text-2xl mb-4">VISION</h3>
+                <p class="text-brand-grey text-sm">To revolutionise the culture, standards and deliverables of the automotive industry, building the leading African brand name in auto sales and services.</p>
+            </div>
+            <div class="bg-zinc-900 p-8 border-t-4 border-white hover:-translate-y-2 transition duration-300 shadow-lg">
+                <i class="fas fa-bullseye text-3xl text-white mb-6"></i>
+                <h3 class="font-orenburg text-2xl mb-4">MISSION</h3>
+                <p class="text-brand-grey text-sm">To deliver verified vehicles with world class service, Integrating Intelligent solutions to help redesign customer experience setting a new benchmark for luxury car ownership In Africa.</p>
+            </div>
+            <div class="bg-zinc-900 p-8 border-t-4 border-brand-red hover:-translate-y-2 transition duration-300 shadow-lg shadow-red-900/10">
+                <i class="fas fa-gem text-3xl text-brand-red mb-6"></i>
+                <h3 class="font-orenburg text-2xl mb-4">VALUES</h3>
+                <p class="text-brand-grey text-sm">Different thinking, solution orientated, and integrity. We believe in doing business transparently and creatively.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer (Same as Index) -->
+    <footer class="bg-black border-t border-brand-red/20 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <img src="logo.png" alt="Icon Automotive" class="h-10 mb-6">
+                    <p class="text-gray-500 text-sm leading-relaxed">Redefining automotive standards in Africa with integrity, innovation, and luxury.</p>
+                </div>
+                <div>
+                    <h4 class="font-orenburg text-xl mb-6 text-brand-white">EXPLORE</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-brand-red transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-brand-red transition">Our Story</a></li>
+                        <li><a href="services.html" class="hover:text-brand-red transition">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-orenburg text-xl mb-6 text-brand-white">CONTACT</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li><i class="fas fa-map-marker-alt text-brand-red mr-2"></i> Ibadan, Oyo State, Nigeria</li>
+                        <li><i class="fas fa-phone text-brand-red mr-2"></i> 0708 506 0716</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-orenburg text-xl mb-6 text-brand-white">FOLLOW US</h4>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-brand-red text-2xl transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-brand-red text-2xl transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-brand-red text-2xl transition"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 text-xs mb-4 md:mb-0">&copy; 2025 Icon Automotive. All rights reserved.</p>
+                <a href="https://adekani.com.ng" target="_blank" class="flex items-center group">
+                    <span class="text-gray-600 text-xs mr-3 group-hover:text-brand-red transition">Website by Adekani</span>
+                    <img src="adekani.png" alt="Adekani" class="h-6 opacity-50 group-hover:opacity-100 transition">
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
